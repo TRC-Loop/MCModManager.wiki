@@ -1,0 +1,1 @@
+Now, press the Open Mods Folder button. it isn`t doing much, it only opens your Mod folder.
